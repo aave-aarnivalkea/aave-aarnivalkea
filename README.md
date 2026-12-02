@@ -12,7 +12,7 @@ About me.. I like rocks. I aspire to be a Geologist. I _really_ like rocks - I c
 <br> Despite being an artist I don't draw often. Sometimes I sculpt stuff using clay. I really enjoy board games.
 <br> I'm also really passionate about fountain pens and inks. I own a TWSBI ECO and I treasure it very much.
 
-[@pony-town-nominations](https://github.com/pony-town-nominations/pony-town-nominations) [@pony-town-nominations](https://github.com/pt-everypony) pony town's Flins <3
+[@pony-town-nominations](https://github.com/pony-town-nominations/pony-town-nominations) [@pt-everypony](https://github.com/pt-everypony) pony town's Flins <3
 ### Was it obvious enough that I like Flins? 🤍
 ![alt text](https://files.catbox.moe/ve4jvk.jpg)
 <br> I wish to collect all sorts of wonderful gemstones, antiques and oddities with this loveable little gentleman. I have no issue emptying our wallets together if it is to decorate our basement in radiant opulence. But none could truly eclipse the glimmer that escapes through this man's phantasm.
